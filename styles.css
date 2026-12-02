@@ -1,0 +1,138 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #292d31;
+  font: clamp(1.0625rem, 1rem + 0.2vw, 1.125rem) / 1.65 Arial, sans-serif;
+}
+
+main {
+  width: min(100% - clamp(2.5rem, 8vw, 7rem), 64rem);
+  margin: clamp(2rem, 5vw, 3.5rem) auto 4rem;
+}
+
+h1, h2, h3 {
+  color: #243745;
+  line-height: 1.25;
+}
+
+h1 {
+  margin: 0 0 2rem;
+  font-size: clamp(1.875rem, 4vw, 2.25rem);
+}
+
+h2 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.5rem, 3vw, 1.75rem);
+}
+
+h3 {
+  margin: 1.4rem 0 0.5rem;
+  font-size: 1rem;
+}
+
+section + section {
+  margin-top: 2.5rem;
+}
+
+.part {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #5a6066;
+  font-size: 0.9375rem;
+  font-weight: normal;
+  line-height: 1.5;
+}
+
+.dates {
+  margin-bottom: 1.25rem;
+  color: #5a6066;
+  font-size: 0.9375rem;
+}
+
+p {
+  margin: 0 0 0.8rem;
+}
+
+ul {
+  margin: 0;
+  padding-inline-start: 1.25rem;
+}
+
+li {
+  padding-inline-start: 0.2rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+.teacher {
+  margin: 1.25rem 0 0;
+  font-size: 1rem;
+}
+
+.illustration {
+  width: min(100%, 32rem);
+  margin: 1.25rem auto 1.4rem;
+}
+
+.illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+table {
+  width: 100%;
+  margin-top: 1.25rem;
+  border: 1px solid #d5d9dc;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  line-height: 1.5;
+}
+
+th, td {
+  border-bottom: 1px solid #d5d9dc;
+  padding: 0.8rem 0.65rem;
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+thead th {
+  background: #f2f4f5;
+  color: #243745;
+}
+
+thead th:first-child {
+  width: 36%;
+}
+
+td, thead th + th {
+  border-left: 1px solid #d5d9dc;
+}
+
+@media (min-width: 1000px) {
+  thead th:first-child {
+    width: 22%;
+  }
+}
+
+tbody th {
+  font-weight: normal;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
